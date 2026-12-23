@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "luna.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "InGameHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "luna",
+  "version": "1.0.0",
+  "name": "LUNA VISUAL CLIENT",
+  "description": "LUNA VISUAL CLIENT",
+  "environment": "client",
+  "entrypoints": { "client": ["luna.client.Luna"] },
+  "mixins": ["luna.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
